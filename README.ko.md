@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/cataly-portrait.webp" width="320" alt="은빛 머리와 붉은 광륜이 있는 Cataly 캐릭터 초상">
-</p>
-
 <h1 align="center">Cataly</h1>
 
 <p align="center">

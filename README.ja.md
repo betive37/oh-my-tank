@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/cataly-portrait.webp" width="320" alt="Cataly のキャラクター肖像：銀色の髪と深紅の光輪">
-</p>
-
 <h1 align="center">Cataly</h1>
 
 <p align="center">

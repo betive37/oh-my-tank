@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/cataly-portrait.webp" width="320" alt="Porträt der Figur Cataly: silbernes Haar und ein purpurroter Heiligenschein">
-</p>
-
 <h1 align="center">Cataly</h1>
 
 <p align="center">

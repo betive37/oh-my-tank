@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/cataly-portrait.webp" width="320" alt="Ritratto del personaggio Cataly: capelli argentati e un'aureola cremisi">
-</p>
-
 <h1 align="center">Cataly</h1>
 
 <p align="center">
